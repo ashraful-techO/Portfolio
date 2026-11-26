@@ -12,6 +12,28 @@ const themeScript = `(function(){try{var t=localStorage.getItem('theme');if(t!==
 export const metadata: Metadata = {
   title: `${profile.name} — ${profile.role}`,
   description: profile.tagline,
+
+  openGraph: {
+    title: "MD. ASHRAFUL ISLAM",
+    description: "Junior Frontend Developer.",
+    siteName: "Portfolio Website",
+    type: "website",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Md Ashraful Islam",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Zaynax Health Admin Dashboard",
+    description: "Manage healthcare operations with ease.",
+    images: ["/opengraph-image"],
+  },
 };
 
 export default function RootLayout({
