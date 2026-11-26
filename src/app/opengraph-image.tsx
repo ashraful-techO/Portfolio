@@ -2,9 +2,10 @@
 
 import { ImageResponse } from "next/og";
 
+export const runtime = "edge";
 export const dynamic = "force-static";
 
-export const alt = "Md. Ashraful Islam Portfolio";
+export const alt = "Md. Ashraful Islam — Frontend Web Developer";
 
 export const size = {
   width: 1200,
@@ -77,8 +78,6 @@ export default function OpenGraphImage() {
         React.js | Next.js Web Developer
       </div>
     </div>,
-    {
-      ...size,
-    },
+    size,
   );
 }

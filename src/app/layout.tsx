@@ -10,32 +10,25 @@ const figtree = Figtree({ subsets: ["latin"], variable: "--font-sans" });
 const themeScript = `(function(){try{var t=localStorage.getItem('theme');if(t!=='light'){document.documentElement.classList.add('dark');}}catch(e){document.documentElement.classList.add('dark');}})();`;
 
 export const metadata: Metadata = {
-  title: `${profile.name} — ${profile.role}`,
-  description: profile.tagline,
-
+  metadataBase: new URL("https://portfolio-yjqq.onrender.com"),
+  title: "Md. Ashraful Islam | Frontend Web Developer",
+  description:
+    "Portfolio of Md. Ashraful Islam, a frontend web developer specializing in React.js and Next.js.",
   openGraph: {
-    title: "MD. ASHRAFUL ISLAM",
-    description: "Junior Frontend Developer.",
-    siteName: "Portfolio Website",
+    title: "Md. Ashraful Islam | Frontend Web Developer",
+    description:
+      "Portfolio of Md. Ashraful Islam, a frontend web developer specializing in React.js and Next.js.",
+    url: "https://portfolio-yjqq.onrender.com",
+    siteName: "Md. Ashraful Islam Portfolio",
     type: "website",
-    images: [
-      {
-        url: "/opengraph-image",
-        width: 1200,
-        height: 630,
-        alt: "Md Ashraful Islam",
-      },
-    ],
   },
-
   twitter: {
     card: "summary_large_image",
-    title: "Zaynax Health Admin Dashboard",
-    description: "Manage healthcare operations with ease.",
-    images: ["/opengraph-image"],
+    title: "Md. Ashraful Islam | Frontend Web Developer",
+    description:
+      "Portfolio of Md. Ashraful Islam, a frontend web developer specializing in React.js and Next.js.",
   },
 };
-
 export default function RootLayout({
   children,
 }: {
