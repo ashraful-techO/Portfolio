@@ -2,7 +2,9 @@
 
 import { ImageResponse } from "next/og";
 
-export const alt = "Zaynax Health Admin Dashboard";
+export const dynamic = "force-static";
+
+export const alt = "Md. Ashraful Islam Portfolio";
 
 export const size = {
   width: 1200,
@@ -62,7 +64,7 @@ export default function OpenGraphImage() {
           marginBottom: "24px",
         }}
       >
-        Md Ashraful Islam
+        Md. Ashraful Islam
       </div>
 
       <div
